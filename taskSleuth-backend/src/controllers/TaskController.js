@@ -1,8 +1,8 @@
 // taskSleuth-backend/src/controllers/TaskController.js
 
 const { Op } = require('sequelize'); // Usado para a operação OR na pesquisa
-const Task = require('../models/Task'); // 🔑 CORREÇÃO VERIFICADA
-const User = require('../models/User'); // 🔑 CORREÇÃO VERIFICADA
+const Task = require('../models/Task.js'); // 🔑 CORREÇÃO VERIFICADA
+const User = require('../models/Users.js'); // 🔑 CORREÇÃO VERIFICADA
 
 // Função auxiliar para encontrar a tarefa de um usuário específico
 const findUserTask = async (taskId, userId) => {

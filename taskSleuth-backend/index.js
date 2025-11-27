@@ -8,8 +8,8 @@ const authRoutes = require('./src/routes/authRoutes');
 const taskRoutes = require('./src/routes/taskRoutes');
 
 // Importa os modelos para que o Sequelize os encontre e crie as tabelas
-require('./src/models/User'); 
-require('./src/models/Task'); 
+require('./src/models/Users.js'); 
+require('./src/models/Task.js'); 
 
 const app = express();
 const PORT = process.env.PORT || 3000;

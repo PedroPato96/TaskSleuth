@@ -3,7 +3,7 @@
 const jwt = require('jsonwebtoken');
 const bcrypt = require('bcryptjs');
 // 🔑 CORREÇÃO APLICADA: Adicionando a extensão explícita '.js' para garantir que o Node encontre o arquivo.
-const User = require('../models/User.js'); 
+const User = require('../models/Users.js');
 const { JWT_SECRET, JWT_OPTIONS } = require('../config/jwtConfig'); 
 
 // Função auxiliar para gerar o token

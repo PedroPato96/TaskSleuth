@@ -2,7 +2,7 @@
 
 const { DataTypes } = require('sequelize');
 const { sequelize } = require('../config/database');
-const User = require('./User'); // Importa o modelo User para a relação
+const User = require('./Users.js'); // Importa o modelo User para a relação
 
 const Task = sequelize.define('Task', {
     id: {
